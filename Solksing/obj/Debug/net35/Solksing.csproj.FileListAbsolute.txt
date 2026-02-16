@@ -1,0 +1,10 @@
+C:\Users\Ukalus\Desktop\SilksongMod\Solksing\bin\Debug\net35\Solksing.dll
+C:\Users\Ukalus\Desktop\SilksongMod\Solksing\bin\Debug\net35\Solksing.pdb
+C:\Users\Ukalus\Desktop\SilksongMod\Solksing\obj\Debug\net35\Solksing.csproj.AssemblyReference.cache
+C:\Users\Ukalus\Desktop\SilksongMod\Solksing\obj\Debug\net35\MyPluginInfo.cs
+C:\Users\Ukalus\Desktop\SilksongMod\Solksing\obj\Debug\net35\Solksing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ukalus\Desktop\SilksongMod\Solksing\obj\Debug\net35\Solksing.AssemblyInfoInputs.cache
+C:\Users\Ukalus\Desktop\SilksongMod\Solksing\obj\Debug\net35\Solksing.AssemblyInfo.cs
+C:\Users\Ukalus\Desktop\SilksongMod\Solksing\obj\Debug\net35\Solksing.csproj.CoreCompileInputs.cache
+C:\Users\Ukalus\Desktop\SilksongMod\Solksing\obj\Debug\net35\Solksing.dll
+C:\Users\Ukalus\Desktop\SilksongMod\Solksing\obj\Debug\net35\Solksing.pdb
